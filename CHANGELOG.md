@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## 2.1.4 (2026-11-28)
+
 - fix: Detect a book or a website project in Quarto 2 too, through the engine module of quarto-lua-modules.
 
 ## 2.1.3 (2026-11-18)
