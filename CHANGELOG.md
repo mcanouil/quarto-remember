@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## 2.2.0 (2026-12-02)
+
 - feat: Add the guard for the `enabled` switch, so a page with `enabled: false` gets no remember code and no schema check report.
 
 ## 2.1.4 (2026-11-28)
