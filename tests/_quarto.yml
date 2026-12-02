@@ -1,0 +1,10 @@
+project:
+  type: default
+  pre-render:
+    - rm -rf _extensions
+    - cp -R ../_extensions _extensions
+  post-render:
+    - rm -rf _extensions
+  render:
+    - _enabled-fixture.qmd
+    - _disabled-fixture.qmd

@@ -1,0 +1,8 @@
+---
+title: "Enabled fixture"
+format: html
+filters:
+  - remember
+---
+
+The extension adds its bootstrap script to this page.

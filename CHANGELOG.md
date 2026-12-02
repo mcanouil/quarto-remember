@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- feat: Add the guard for the `enabled` switch, so a page with `enabled: false` gets no remember code and no schema check report.
+
 ## 2.1.4 (2026-11-28)
 
 - fix: Detect a book or a website project in Quarto 2 too, through the engine module of quarto-lua-modules.

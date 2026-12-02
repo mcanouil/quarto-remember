@@ -1,0 +1,11 @@
+---
+title: "Disabled fixture"
+format: html
+filters:
+  - remember
+extensions:
+  remember:
+    enabled: false
+---
+
+The extension adds nothing to this page.
