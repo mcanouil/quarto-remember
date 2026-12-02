@@ -14,6 +14,16 @@ This will install the extension under the `_extensions` subdirectory.
 
 If you're using version control, you will want to check in this directory.
 
+## Turning the extension off
+
+Set `enabled: false` under `extensions.remember` in the front matter of a page, and the extension adds nothing to that page.
+
+```yaml
+extensions:
+  remember:
+    enabled: false
+```
+
 ## Documentation
 
 The full documentation lives at <https://m.canouil.dev/quarto-remember/>: the three options, what each format stores, when the reader is prompted, and the site itself running the extension so you can try it.

@@ -8,3 +8,4 @@
 **/*.quarto_ipynb
 /.tmp/
 /_site/
+/tests/.quarto/
