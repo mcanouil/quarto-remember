@@ -1,0 +1,72 @@
+version: 1
+root: ..
+build: _samples
+output: assets/gallery
+base-path: "/quarto-remember"
+inputs:
+  - _samples
+  - ../_extensions/remember
+  - _scripts/capture.sh
+  - _scripts/render-samples.sh
+  - _scripts/sync-extension.sh
+shots:
+  - name: remember-clip
+    source: _output/article.html
+    kind: video
+    viewport: {width: 960, height: 540}
+    aria-label: A reader scrolls an article, closes the tab, returns and resumes where they stopped.
+    description: >-
+      An article titled Notes on the long read is open at the top.
+      The reader scrolls down through several sections, then selects Close this tab for now.
+      A page titled Tab closed stands for a closed tab, and the reader selects Open the article again.
+      The article opens at the top, and a banner below the title reads Resume reading, with a Resume and a Dismiss button.
+      The reader selects Resume, and the page scrolls back to the section where they stopped.
+    steps:
+      - wait: 800
+      - scroll: 350
+      - wait: 300
+      - scroll: 350
+      - wait: 300
+      - scroll: 350
+      - wait: 300
+      - scroll: 350
+      - wait: 300
+      - scroll: 300
+      - wait: 900
+      - click: "#leave a"
+      - wait: 1500
+      - click: "#return a"
+      - wait: 2000
+      - click: ".remember-btn-accept"
+      - wait: 2000
+  - name: remember-scrolled
+    source: _output/article.html
+    kind: html
+    viewport: {width: 960, height: 540}
+    steps:
+      - scroll: 1700
+      - wait: 600
+  - name: remember-prompt
+    source: _output/article.html
+    kind: html
+    viewport: {width: 960, height: 540}
+    steps:
+      - scroll: 1700
+      - wait: 900
+      - click: "#leave a"
+      - wait: 600
+      - click: "#return a"
+      - wait: 1500
+  - name: remember-restored
+    source: _output/article.html
+    kind: html
+    viewport: {width: 960, height: 540}
+    steps:
+      - scroll: 1700
+      - wait: 900
+      - click: "#leave a"
+      - wait: 600
+      - click: "#return a"
+      - wait: 1500
+      - click: ".remember-btn-accept"
+      - wait: 1500

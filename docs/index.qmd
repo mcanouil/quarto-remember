@@ -10,6 +10,7 @@ page-layout: full
 title-block-style: none
 toc: false
 anchor-sections: false
+lightbox: auto
 ---
 
 ::: {.atelier-landing}
@@ -59,6 +60,27 @@ Install it from your editor with [Quarto Wizard](https://m.canouil.dev/quarto-wi
 :::
 
 :::
+
+:::
+
+## See it in each format
+
+The sample is a long article and a page that stands for a closed tab.
+The extension has its own code for HTML pages, books and Reveal.js decks, and this clip shows the HTML page.
+Other output formats have no reader to bring back, so they have nothing to show.
+
+{{< clip assets/gallery/remember-clip.mp4 poster=assets/gallery/remember-prompt.png figcaption="A reader scrolls an article, closes the tab, comes back and resumes." autoplay loop >}}
+
+The clip plays by itself only when your system allows motion.
+The pictures below show the three states on their own.
+
+::: {layout-ncol=3}
+
+![Before leaving, the article scrolled to the middle](assets/gallery/remember-scrolled.png){group="html" fig-alt="The article Notes on the long read, scrolled down to a section in the middle, with no banner." width="960" height="540" loading="lazy"}
+
+![On return, a banner offers to resume](assets/gallery/remember-prompt.png){group="html" fig-alt="The article opened again at the top, with a Resume reading banner under the title and a Resume and a Dismiss button." width="960" height="540" loading="lazy"}
+
+![After Resume, back where the reader stopped](assets/gallery/remember-restored.png){group="html" fig-alt="The article scrolled to the same section as before leaving, with the banner gone." width="960" height="540" loading="lazy"}
 
 :::
 

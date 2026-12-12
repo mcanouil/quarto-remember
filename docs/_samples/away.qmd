@@ -1,0 +1,15 @@
+---
+title: "Tab closed"
+subtitle: "A stand-in for closing the tab and coming back later"
+output-file: away.html
+include-in-header:
+  - text: |
+      <script>sessionStorage.clear();</script>
+---
+
+This page stands for closing the tab.
+A new tab starts with no browsing session, so the article treats the next visit as a return.
+
+::: {#return}
+[Open the article again](article.html){.btn .btn-primary}
+:::
