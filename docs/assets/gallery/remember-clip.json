@@ -1,0 +1,5 @@
+{
+  "aria-label": "A reader scrolls an article, closes the tab, returns and resumes where they stopped.",
+  "description": "An article titled Notes on the long read is open at the top. The reader scrolls down through several sections, then selects Close this tab for now. A page titled Tab closed stands for a closed tab, and the reader selects Open the article again. The article opens at the top, and a banner below the title reads You visited this page just now, with a Resume and a Dismiss button. The reader selects Resume, and the page scrolls back to the Books and manuals section, where they stopped.",
+  "duration": 9.0
+}

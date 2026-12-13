@@ -1,0 +1,129 @@
+---
+title: "Notes on the long read"
+subtitle: "A field guide for pages that take more than one sitting"
+output-file: article.html
+include-in-header:
+  - text: |
+      <style>#leave { position: fixed; left: 0; right: 0; bottom: 0; z-index: 10; padding: 0.75rem 1.25rem; text-align: right; background: #fff; border-top: 1px solid #dee2e6; }</style>
+---
+
+A long page is rarely read in one sitting.
+People read a section on the train, close the laptop, and come back the next day.
+
+## Why position matters
+
+The browser remembers the address of a page and nothing else.
+When the reader returns, the page opens at the top, and the search for the last paragraph starts again.
+
+A page of six thousand words is a small book.
+Nobody expects the reader to finish it before the tea gets cold.
+
+Finding the place costs more than it seems.
+Headings help, but only when the reader remembers which heading it was.
+
+## What to keep
+
+Three things are enough to put someone back: how far they scrolled, which section was on screen, and when they were last here.
+Everything else is noise.
+
+The scroll position is the cheapest to store.
+The section is the most useful, because it survives a change of window size.
+
+A good return prompt says how long ago the visit was.
+That lets the reader decide whether the place is still worth finding.
+
+## When to stay quiet
+
+A reader who moves from one page of a site to another has not left.
+Offering to restore a position in the middle of a visit is an interruption.
+
+Silence is a feature.
+A prompt that appears too often teaches the reader to ignore it.
+
+The same goes for a page that was barely read.
+A few lines of scroll is not worth a prompt.
+
+## Where the data lives
+
+The position belongs to the reader, so it stays in the reader's browser.
+No server sees it, and clearing the site data removes it.
+
+There is no account and no sign-in.
+The record is a few lines of text that the browser keeps for this one site.
+
+## Long documents
+
+Reports, manuals and theses run to dozens of pages.
+Readers dip in and out of them for weeks.
+
+Annexes, appendices and reference tables make the problem worse.
+The reader jumps to the one they need, and loses the main thread.
+
+A bookmark does the job only when the reader thinks to set one.
+Automatic memory does it every time, and without a cost.
+
+## Writing for returning readers
+
+Short sections with clear headings make a return easy.
+A summary at the top lets the reader recover the thread before they resume.
+
+Avoid sections that only make sense after the one before them.
+A reader who returns mid-way should still be able to follow.
+
+## Books and manuals
+
+A book adds a second coordinate: the chapter.
+Position inside a chapter means little without it.
+
+Each chapter is its own page, so the reader can land in the wrong one.
+Remembering the chapter first, and the scroll second, fixes that.
+
+## Slide decks
+
+A deck has no scroll, only a slide and a step inside it.
+The same idea applies: note where the reader was, and offer to go back.
+
+Talks are watched twice more often than they are given.
+A reader who reopens the deck a week later wants the slide, not the title.
+
+## Shared computers
+
+A library terminal, a family tablet or a borrowed laptop all keep their own browser data.
+The position stays with that browser and never follows the reader anywhere else.
+
+That is a limit, and it is also a guarantee.
+Nothing about the visit leaves the device.
+
+## Reading on a phone
+
+Phones throw tabs away to save memory.
+A page that was open an hour ago may reload from scratch when the reader switches back.
+
+Remembering the position turns that reload into a small hiccup instead of a lost place.
+
+## Testing the idea
+
+Open a long page, scroll a good way down, and close the tab.
+Open the page again in a new tab and see whether the place is offered back.
+
+Then follow a link inside the site and check that nothing is offered.
+Both checks matter, because the second one is what keeps the feature polite.
+
+## Closing thoughts
+
+Respect for the reader's time is a design choice.
+Putting them back where they stopped is one of the cheapest ways to show it.
+
+The best interface is the one the reader does not notice.
+A small prompt that appears once, then goes away, is close to that.
+
+## Last words
+
+Nothing here is new, but it is easy to forget.
+Leave the page, come back, and carry on.
+
+::: {#leave}
+
+[Close this tab for now](away.html){.btn .btn-outline-secondary}
+
+:::
