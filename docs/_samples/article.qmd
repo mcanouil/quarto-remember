@@ -4,7 +4,7 @@ subtitle: "A field guide for pages that take more than one sitting"
 output-file: article.html
 include-in-header:
   - text: |
-      <style>#leave { background: #fff; position: fixed; right: 1.25rem; bottom: 1.25rem; z-index: 10; }</style>
+      <style>#leave { position: fixed; left: 0; right: 0; bottom: 0; z-index: 10; padding: 0.75rem 1.25rem; text-align: right; background: #fff; border-top: 1px solid #dee2e6; }</style>
 ---
 
 A long page is rarely read in one sitting.
@@ -123,6 +123,7 @@ Nothing here is new, but it is easy to forget.
 Leave the page, come back, and carry on.
 
 ::: {#leave}
-[Close this tab for now](away.html){.btn .btn-outline-secondary}
-:::
 
+[Close this tab for now](away.html){.btn .btn-outline-secondary}
+
+:::

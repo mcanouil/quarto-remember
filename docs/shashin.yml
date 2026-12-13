@@ -19,8 +19,8 @@ shots:
       An article titled Notes on the long read is open at the top.
       The reader scrolls down through several sections, then selects Close this tab for now.
       A page titled Tab closed stands for a closed tab, and the reader selects Open the article again.
-      The article opens at the top, and a banner below the title reads Resume reading, with a Resume and a Dismiss button.
-      The reader selects Resume, and the page scrolls back to the section where they stopped.
+      The article opens at the top, and a banner below the title reads You visited this page just now, with a Resume and a Dismiss button.
+      The reader selects Resume, and the page scrolls back to the Books and manuals section, where they stopped.
     steps:
       - wait: 800
       - scroll: 350
