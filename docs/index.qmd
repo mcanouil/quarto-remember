@@ -69,7 +69,7 @@ The sample is a long article and a page that stands for a closed tab.
 The extension has its own code for HTML pages, books and Reveal.js decks, and this clip shows the HTML page.
 Other output formats have no reader to bring back, so they have nothing to show.
 
-{{< clip assets/gallery/remember-clip.mp4 poster=assets/gallery/remember-prompt.png figcaption="A reader scrolls an article, closes the tab, comes back and resumes." autoplay loop >}}
+{{< clip assets/gallery/remember-clip.mp4 autoplay loop poster=assets/gallery/remember-prompt.png figcaption="A reader scrolls an article, closes the tab, comes back and resumes." >}}
 
 The clip plays by itself only when your system allows motion.
 The pictures below show the three states on their own.
