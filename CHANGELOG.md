@@ -2,7 +2,7 @@
 
 ## Unreleased
 
-- fix: Resume now ignores a stored position that leads to another site.
+- fix: Resume now ignores a stored position that leads to another site. (#59)
 
 ## 2.2.0 (2026-12-02)
 
